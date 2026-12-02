@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "region": "Main-Tauber-Kreis",
   "items": [
     {
@@ -336,15 +336,6 @@
       }
     },
     {
-      "category": "Sonstiges",
-      "title": "Foto: Stadt WertheimMeldung vom19. November 2026Erddeponie Nassig geschlossenDie Erddeponie Nassig ist ab sofort witterungsbedingt geschlossen. Der starke Regen der vergangenen Tage hat die Wege stark aufgeweicht. Sie öffnet voraussichtlich am Dienstag, 1. Dezember, wieder.",
-      "summary": "Die Erddeponie Nassig ist ab sofort witterungsbedingt geschlossen. Der starke Regen der vergangenen Tage hat die Wege stark aufgeweicht. Sie öffnet voraussichtlich am Dienstag, 1. Dezember, wieder.",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/erddeponie-nassig-geschlossen"
-      }
-    },
-    {
       "category": "Verein",
       "title": "Meldung vom18. November 2026Welcome Center berät in WertheimDas Welcome Center Heilbronn-Franken bietet in Wertheim am Mittwoch, 2. Dezember, eine Beratung mit vorheriger Terminvereinbarung an. Sprechzeit ist von 13.30 bis 15.30 Uhr in der Außenstelle des Rathauses am Reinhardshof, John-F.-Kennedy-Straße 1.",
       "summary": "Das Welcome Center Heilbronn-Franken bietet in Wertheim am Mittwoch, 2. Dezember, eine Beratung mit vorheriger Terminvereinbarung an. Sprechzeit ist von 13.30 bis 15.30 Uhr in der Außenstelle des Rathauses am Reinhardshof, John-F.-Kennedy-Straße 1.",
@@ -360,6 +351,60 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/ehrenamtsliste-gibt-ueberblick-ueber-angebote-im-kreis"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Die Fischerei Grimm aus Aschaffenburg erweitert ab dem 18. November mittwochs das Angebot auf dem Wertheimer Wochenmarkt. Foto: Fischerei GrimmMeldung vom17. November 2026Neuer Fischstand auf dem WochenmarktDie Fischerei Grimm aus Aschaffenburg bereichert künftig den Wochenmarkt am Mittwoch. Für Fischliebhaber bringt sie ein großes Sortiment auf den Marktplatz. Erstmals wird der Fischstand am Mittwoch, 18. November, das Angebot des Wochenmarkts bereichern.",
+      "summary": "Die Fischerei Grimm aus Aschaffenburg bereichert künftig den Wochenmarkt am Mittwoch. Für Fischliebhaber bringt sie ein großes Sortiment auf den Marktplatz. Erstmals wird der Fischstand am Mittwoch, 18. November, das Angebot des Wochenmarkts bereichern.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/3631287"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Meldung vom17. November 2026Sonderausstellung „Vielfalt, die zusammenwächst“Eine Sonderausstellung im Grafschaftsmuseum schließt den Reigen der Veranstaltungen, mit denen Wertheim das Jubiläum „50 Jahre Große Kreisstadt“ feiert. Die Ausstellung „Vielfalt, die zusammenwächst“ ist vom 28. November bis 14. Februar zu sehen.",
+      "summary": "Eine Sonderausstellung im Grafschaftsmuseum schließt den Reigen der Veranstaltungen, mit denen Wertheim das Jubiläum „50 Jahre Große Kreisstadt“ feiert. Die Ausstellung „Vielfalt, die zusammenwächst“ ist vom 28. November bis 14. Februar zu sehen.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/sonderausstellung-vielfalt-die-zusammenwaechst"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Foto: Stadt Wertheim / Peter FrischmuthMeldung vom13. November 2026Stadtteilbeirat Innenstadt tagtDer Stadtteilbeirat Innenstadt kommt am Mittwoch, 2. Dezember, zu einer öffentlichen Sitzung zusammen. Sie beginnt um 18 Uhr im Arkadensaal. Auf der Tagesordnung stehen:",
+      "summary": "Der Stadtteilbeirat Innenstadt kommt am Mittwoch, 2. Dezember, zu einer öffentlichen Sitzung zusammen. Sie beginnt um 18 Uhr im Arkadensaal. Auf der Tagesordnung stehen:",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/stadtteilbeirat-innenstadt-tagt"
+      }
+    },
+    {
+      "category": "Verein",
+      "title": "23 Bürgerinnen und Bürger wurden für ihr couragiertes Handeln mit dem Zivilcouragepreis ausgezeichnet. Darunter waren auch mehrere Geehrte aus Wertheim. Foto: Landratsamt Main-Tauber-KreisMeldung vom12. November 2026Zivilcouragepreis für mutiges Handeln verliehenBei der Verleihung des Zivilcouragepreises des Fördervereins Aktionskreis Sucht- und Gewaltprävention, Sicherheit und Gesundheitsförderung (AkS) im Main-Tauber-Kreis sind im Landratsamt in Tauberbischofsheim insgesamt 23 Bürgerinnen und Bürger für ihr couragiertes Handeln ausgezeichnet worden.",
+      "summary": "Bei der Verleihung des Zivilcouragepreises des Fördervereins Aktionskreis Sucht- und Gewaltprävention, Sicherheit und Gesundheitsförderung (AkS) im Main-Tauber-Kreis sind im Landratsamt in Tauberbischofsheim insgesamt 23 Bürgerinnen und Bürger für ihr couragiertes Handeln ausgezeichnet worden.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/zivilcouragepreis-fuer-mutiges-handeln-verliehen-"
+      }
+    },
+    {
+      "category": "Politik",
+      "title": "Der Kindergarten im Stadtteil Eichel-Hofgarten soll durch einen modernen Neubau ersetzt werden. Foto: Stadt WertheimMeldung vom11. November 2026Kita-Standorte sollen zukunftssicher werdenDie Stadt Wertheim will zwei wichtige Kindergartenstandorte fit für die Zukunft machen. Der Ausschuss für Bauwesen und Umwelt hat in seiner jüngsten Sitzung einstimmig empfohlen, sowohl den Neubau eines Kindergartens im Stadtteil Hofgarten als auch die Generalsanierung des Kindergartens Wartberg auf den Weg zu bringen. Die endgültige Entscheidung trifft der Gemeinderat.",
+      "summary": "Die Stadt Wertheim will zwei wichtige Kindergartenstandorte fit für die Zukunft machen. Der Ausschuss für Bauwesen und Umwelt hat in seiner jüngsten Sitzung einstimmig empfohlen, sowohl den Neubau eines Kindergartens im Stadtteil Hofgarten als auch die Generalsanierung des Kindergartens Wartberg auf",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/kita-standorte-sollen-zukunftssicher-werden"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Sozialdezernentin Elisabeth Krug (links) und Ulrike Kempf präsentieren den neuen Online-Wegweiser Gemeindepsychiatrie. Foto: Landratsamt Main-Tauber-KreisMeldung vom11. November 2026Psychiatrischer Wegweiser ist onlineWo finden Menschen mit psychischen Erkrankungen und ihre Angehörigen passende Unterstützung? Antworten darauf gibt der neue Online-Wegweiser Gemeindepsychiatrie des Main-Tauber-Kreises. Er bündelt medizinische, therapeutische und soziale Hilfsangebote und ermöglicht einen schnellen Überblick über die Anlaufstellen in der Region. Das Angebot ist ab sofort auf der Internetseite des Landratsamtes abrufbar.",
+      "summary": "Wo finden Menschen mit psychischen Erkrankungen und ihre Angehörigen passende Unterstützung? Antworten darauf gibt der neue Online-Wegweiser Gemeindepsychiatrie des Main-Tauber-Kreises. Er bündelt medizinische, therapeutische und soziale Hilfsangebote und ermöglicht einen schnellen Überblick über di",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/psychiatrischer-wegweiser-ist-online"
       }
     },
     {
