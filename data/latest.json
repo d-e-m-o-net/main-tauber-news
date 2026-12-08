@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "region": "Main-Tauber-Kreis",
   "items": [
     {
@@ -120,15 +120,6 @@
       }
     },
     {
-      "category": "Sonstiges",
-      "title": "Bad Mergentheimer Weihnachtsmarkt wächst weiter und setzt neue Akzente",
-      "summary": "[key]steht für die Tastenkombination, welche Sie drücken müssen, um\n\t\t\t\t\t\t\t\tauf dieaccesskeysIhres Browsers Zugriff zu erhalten.",
-      "source": {
-        "name": "Stadt Bad Mergentheim",
-        "url": "https://www.bad-mergentheim.de/de/presse/presse-aktuell/bad-mergentheimer-weihnachtsmarkt-waechst-weiter-und-setzt-neue-akzente-id_6728/"
-      }
-    },
-    {
       "category": "Wirtschaft",
       "title": "Stadt Wertheim als Arbeitgeber",
       "summary": "Sie lieben Abwechslung, nicht nur privat, sondern auch im Berufsleben? Dann sind Sie bei uns richtig! In 14 Referaten, vier Stabsstellen und fünf Eigenbetrieben können Sie Ihre Ideen einbringen und viel für die Stadt bewegen.Verwaltung, Finanzen, Soziales, Bürgerservice, Integration, Wirtschaft, Ver",
@@ -192,6 +183,33 @@
       }
     },
     {
+      "category": "Sport",
+      "title": "Die Straßenmeisterei Külsheim setzt am Mittwoch, 9. Dezember, diesen Fahrbahnschaden an der L 2310 bei Mondfeld provisorisch instand. Foto: Landratsamt Main-Tauber-Kreis/Martin WinklerMeldung vom08. Dezember 2026Fahrbahnschaden an der L 2310 wird instandgesetztDie Straßenmeisterei Külsheim wird am Mittwoch, 9. Dezember, gemeinsam mit der Firma Konrad-Bau einen Fahrbahnschaden an der Landesstraße 2310 bei Mondfeld instandsetzen. Darüber informiert das Landratsamt Main-Tauber-Kreis.",
+      "summary": "Die Straßenmeisterei Külsheim wird am Mittwoch, 9. Dezember, gemeinsam mit der Firma Konrad-Bau einen Fahrbahnschaden an der Landesstraße 2310 bei Mondfeld instandsetzen. Darüber informiert das Landratsamt Main-Tauber-Kreis.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/fahrbahnschaden-an-der-l-2310-wird-instandgesetzt"
+      }
+    },
+    {
+      "category": "Blaulicht",
+      "title": "Foto: Stadt WertheimMeldung vom08. Dezember 2026Wilhelm-Blos-Straße gesperrtEin Abschnitt der Wilhelm-Blos-Straße in der Wertheimer Innenstadt muss von 14. bis 16. Dezember für den Fahrzeugverkehr gesperrt werden. Fußgänger hingegen können die Baustelle passieren. Der Abschnitt liegt auf Höhe des Polizeireviers Wertheim.",
+      "summary": "Ein Abschnitt der Wilhelm-Blos-Straße in der Wertheimer Innenstadt muss von 14. bis 16. Dezember für den Fahrzeugverkehr gesperrt werden. Fußgänger hingegen können die Baustelle passieren. Der Abschnitt liegt auf Höhe des Polizeireviers Wertheim.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/wilhelm-blos-strasse-gesperrt"
+      }
+    },
+    {
+      "category": "Blaulicht",
+      "title": "Vertreter des Tender Main, der Sparkasse Tauberfranken, der Gastfamilien, der Stadt Wertheim und des Vereins „Ein langer Weg“ bei der Spendenübergabe im Rathaushof. Foto: Stadt Wertheim.Meldung vom08. Dezember 2026Tender Main unterstützt Verein „Ein langer Weg“Mit einer Spende aus den Erlösen des Wertheimer Weihnachtsmarkts unterstützt das Patenschiff Tender Main den Verein „Ein langer Weg“. Die Organisation hilft Unfallopfern dabei, Schritt für Schritt zurück in ein selbstbestimmtes Leben zu finden. Die Spende, die die Sparkasse Tauberfranken noch aufgestockt hat, wurde am Montag im Rathaushof übergeben.",
+      "summary": "Mit einer Spende aus den Erlösen des Wertheimer Weihnachtsmarkts unterstützt das Patenschiff Tender Main den Verein „Ein langer Weg“. Die Organisation hilft Unfallopfern dabei, Schritt für Schritt zurück in ein selbstbestimmtes Leben zu finden. Die Spende, die die Sparkasse Tauberfranken noch aufges",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/tender-main-unterstuetzt-verein-ein-langer-weg"
+      }
+    },
+    {
       "category": "Sonstiges",
       "title": "Foto: Stadt WertheimMeldung vom07. Dezember 2026Mit dem Nachtwächter im Laternenschein zur BurgAlle Jahre wieder lädt das Burgrestaurant Wertheim zu einem stimmungsvollen, vorweihnachtlichen Abend auf die Burg ein. Am Donnerstag, 10. Dezember, beginnt um 18.30 Uhr an der Stiftskirche ein gemeinsamer Laternen-Spaziergang hinauf zur Burg.",
       "summary": "Alle Jahre wieder lädt das Burgrestaurant Wertheim zu einem stimmungsvollen, vorweihnachtlichen Abend auf die Burg ein. Am Donnerstag, 10. Dezember, beginnt um 18.30 Uhr an der Stiftskirche ein gemeinsamer Laternen-Spaziergang hinauf zur Burg.",
@@ -234,15 +252,6 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/sitzung-des-ortschaftsrats-reicholzheim"
-      }
-    },
-    {
-      "category": "Kultur",
-      "title": "Meldung vom04. Dezember 2026Digitale Beratung für UnternehmenDie Industrie- und Handelskammer Heilbronn-Franken bietet in Kooperation mit der Stadt Wertheim eine digitale Beratung zu den Themenschwerpunkten Existenzfestigung, Unternehmenswachstum und Unternehmenssicherung an. Die Beratung richtet sich an Mitgliedsunternehmen und findet am Dienstag, 8. Dezember, statt. Die Teilnahme ist kostenfrei.",
-      "summary": "Die Industrie- und Handelskammer Heilbronn-Franken bietet in Kooperation mit der Stadt Wertheim eine digitale Beratung zu den Themenschwerpunkten Existenzfestigung, Unternehmenswachstum und Unternehmenssicherung an. Die Beratung richtet sich an Mitgliedsunternehmen und findet am Dienstag, 8. Dezembe",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/digitale-beratung-fuer-unternehmen"
       }
     },
     {
@@ -300,21 +309,39 @@
       }
     },
     {
-      "category": "Sport",
-      "title": "Bei der Auszeichnung des Familiennetzwerks in Berlin (von links): Alex Schuck, Almut Enderlein für das Bundesfamilienministerium, Ina Nolte und Oberbürgermeister Markus Herrera Torrez. Bild: Lokale Bündnisse für FamilieMeldung vom20. November 2026Auszeichnung für Familiennetzwerk WertheimDas Familiennetzwerk Wertheim ist vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend als „Ausgezeichnetes Bündnis 2026/2027“ geehrt worden. Die Auszeichnung wurde im Rahmen des Bündnisdialogs der Bundesinitiative „Lokale Bündnisse für Familie“ in Berlin verliehen. Die Veranstaltung stand unter dem Motto „Verantwortung übernehmen: Lokale Bündnisse für Familien vor Ort“.",
-      "summary": "Das Familiennetzwerk Wertheim ist vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend als „Ausgezeichnetes Bündnis 2026/2027“ geehrt worden. Die Auszeichnung wurde im Rahmen des Bündnisdialogs der Bundesinitiative „Lokale Bündnisse für Familie“ in Berlin verliehen. Die Veranstalt",
+      "category": "Sonstiges",
+      "title": "Foto: Stadt WertheimMeldung vom30. November 2026Ortschaftsrat Sachsenhausen tagtEine öffentliche Sitzung des Ortschaftsrates Sachsenhausen findet am Mittwoch, 16. Dezember, statt. Beginn ist um 19.30 Uhr in der Turnhalle. Auf der Tagesordnung stehen:",
+      "summary": "Eine öffentliche Sitzung des Ortschaftsrates Sachsenhausen findet am Mittwoch, 16. Dezember, statt. Beginn ist um 19.30 Uhr in der Turnhalle. Auf der Tagesordnung stehen:",
       "source": {
         "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/auszeichnung-fuer-familiennetzwerk-wertheim"
+        "url": "https://www.wertheim.de/ortschaftsrat-sachsenhausen-tagt"
       }
     },
     {
-      "category": "Politik",
-      "title": "Das Bürgerspital setzt seinen Erfolgskurs fort. Über die Entwicklung berichtete Geschäftsführer Alexander Gläser im Gemeinderat. Foto: Stadt Wertheim / Peter FrischmuthMeldung vom19. November 2026Bürgerspital wächst schneller als geplantWeniger als zwei Jahre nach seiner Inbetriebnahme im Januar 2025 liegt das Bürgerspital Wertheim auf Wachstumskurs. „Wir sind unserem eigenen Entwicklungsplan, der bis Ende 2027 angelegt ist, derzeit um ein gutes halbes Jahr voraus“, informierte Alexander Gläser, Geschäftsführer der Bürgerspital Wertheim gGmbH, im Gemeinderat.",
-      "summary": "Weniger als zwei Jahre nach seiner Inbetriebnahme im Januar 2025 liegt das Bürgerspital Wertheim auf Wachstumskurs. „Wir sind unserem eigenen Entwicklungsplan, der bis Ende 2027 angelegt ist, derzeit um ein gutes halbes Jahr voraus“, informierte Alexander Gläser, Geschäftsführer der Bürgerspital Wer",
+      "category": "Sonstiges",
+      "title": "Foto: Stadt WertheimMeldung vom27. November 2026Gehweg auf der Odenwaldbrücke bleibt länger gesperrtDer neue mainseitige Geh- und Radweg entlang Odenwaldbrücke bleibt voraussichtlich bis Freitag, 11. Dezember, gesperrt. Die Sperrung wurde verlängert, da wichtige Bauteile für die Übergangskonstruktionen noch nicht geliefert wurden.",
+      "summary": "Der neue mainseitige Geh- und Radweg entlang Odenwaldbrücke bleibt voraussichtlich bis Freitag, 11. Dezember, gesperrt. Die Sperrung wurde verlängert, da wichtige Bauteile für die Übergangskonstruktionen noch nicht geliefert wurden.",
       "source": {
         "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/buergerspital-waechst-schneller-als-geplant"
+        "url": "https://www.wertheim.de/3695674"
+      }
+    },
+    {
+      "category": "Sport",
+      "title": "Der Familienpass bietet zahlreiche Vergünstigungen, beispielweise bei den Kita-Beiträgen. Foto: Stadt Wertheim / ShutterstockMeldung vom27. November 2026Jetzt Familienpass für 2027 beantragenMit dem Familienpass setzt die Stadt Wertheim Jahr für Jahr ein klares Signal für Familienfreundlichkeit. Er wurde ab 2022 durch mehrere Komponenten so verbessert, dass mehr Familien ihn nutzen können. Für das nächste Jahr hat die Stadt nun die Einkommensgrenzen nochmals angehoben, um den Kreis der Anspruchsberechtigten zu erweitern. Der Familienpass für 2027 kann ab         Dienstag, 1. Dezember 2026         , beantragt werden.",
+      "summary": "Mit dem Familienpass setzt die Stadt Wertheim Jahr für Jahr ein klares Signal für Familienfreundlichkeit. Er wurde ab 2022 durch mehrere Komponenten so verbessert, dass mehr Familien ihn nutzen können. Für das nächste Jahr hat die Stadt nun die Einkommensgrenzen nochmals angehoben, um den Kreis der ",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/jetzt-familienpass-fuer-2027-beantragen"
+      }
+    },
+    {
+      "category": "Sport",
+      "title": "Hubert Sauter überreicht Oberbürgermeister Markus Herrera Torrez das alfi-Buch mit der berühmten „Kanzlerkanne“ auf dem Cover. Foto: Stadt WertheimMeldung vom27. November 2026Deutsch-deutsche Industriegeschichte zwischen Rhön und MainDie Geschichte des Traditionsunternehmens alfi verbindet die Stadt Wertheim eng mit dem thüringischen Fischbach in der Rhön. Diese besondere Unternehmensgeschichte ist nun im Buch „alfi – Eine ost-west-deutsche Unternehmensgeschichte“ erschienen. Hubert Sauter, langjähriger Geschäftsführer von alfi in Wertheim und Co-Autor des Werkes, überreichte Oberbürgermeister Markus Herrera Torrez ein Exemplar.",
+      "summary": "Die Geschichte des Traditionsunternehmens alfi verbindet die Stadt Wertheim eng mit dem thüringischen Fischbach in der Rhön. Diese besondere Unternehmensgeschichte ist nun im Buch „alfi – Eine ost-west-deutsche Unternehmensgeschichte“ erschienen. Hubert Sauter, langjähriger Geschäftsführer von alfi ",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/deutsch-deutsche-industriegeschichte-zwischen-rhoen-und-main"
       }
     },
     {
