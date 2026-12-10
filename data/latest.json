@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "region": "Main-Tauber-Kreis",
   "items": [
     {
@@ -112,11 +112,11 @@
     },
     {
       "category": "Sonstiges",
-      "title": "Der Aufbau läuft, der Countdown auch: Manege frei für den Main-Tauber Weihnachtscircus",
+      "title": "Flächenlose auf den Gemarkungen Bad Mergentheim und Althausen werden versteigert",
       "summary": "[key]steht für die Tastenkombination, welche Sie drücken müssen, um\n\t\t\t\t\t\t\t\tauf dieaccesskeysIhres Browsers Zugriff zu erhalten.",
       "source": {
         "name": "Stadt Bad Mergentheim",
-        "url": "https://www.bad-mergentheim.de/de/presse/presse-aktuell/der-aufbau-laeuft-der-countdown-auch-manege-frei-fuer-den-main-tauber-weihnachtscircus-id_6725/"
+        "url": "https://www.bad-mergentheim.de/de/presse/presse-aktuell/flaechenlose-auf-den-gemarkungen-bad-mergentheim-und-althausen-werden-versteigert-id_6447/"
       }
     },
     {
@@ -126,15 +126,6 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/aktuelles/karriere/stadt+wertheim+als+arbeitgeber"
-      }
-    },
-    {
-      "category": "Verein",
-      "title": "Krankenhausstandort Wertheim",
-      "summary": "Die Stadt Wertheim hat das Areal der ehemaligen Rotkreuzklinik 2024 erworben. Innerhalb weniger Monate wurde es zur zentralen Gesundheitseinrichtung in der Region. Seit Anfang 2025 sind unter einem Dach vereint: Grund- und Regelversorgung, Notfallversorgung, bariatrische Fachabteilung, stationäre ne",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/aktuelles/krankenhausstandort-wertheim"
       }
     },
     {
@@ -166,6 +157,24 @@
     },
     {
       "category": "Sonstiges",
+      "title": "Gesundheitsstandort Wertheim",
+      "summary": "Wertheim verfügt über ein vielfältiges Gesundheitsangebot für die Menschen in der Stadt und der umliegenden Region. Haus- und Facharztpraxen, Apotheken, das Bürgerspital Wertheim als Krankenhaus der Grund- und Regelversorgung und weitere Gesundheitsdienstleister leisten gemeinsam einen wichtigen Bei",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/leben-in-wertheim/gesundheit-und-soziales/gesundheitsstandort-wertheim"
+      }
+    },
+    {
+      "category": "Verein",
+      "title": "Krankenhausstandort Wertheim",
+      "summary": "Die Stadt Wertheim hat das Areal der ehemaligen Rotkreuzklinik 2024 erworben. Innerhalb weniger Monate wurde es zur zentralen Gesundheitseinrichtung in der Region. Seit Anfang 2025 sind unter einem Dach vereint: Grund- und Regelversorgung, Notfallversorgung, bariatrische Fachabteilung, stationäre ne",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/leben-in-wertheim/gesundheit-und-soziales/krankenhausstandort-wertheim"
+      }
+    },
+    {
+      "category": "Sonstiges",
       "title": "Bauen in Wertheim",
       "summary": "Um dem Wunsch nach eigenem Grund und Boden für den Wohnungsbau gerecht zu werden, wurden in den letzten Jahren eine ganze Reihe von Wohnbaugebieten erschlossen. Grundlage für den Neubau eines Wohnhauses bilden die einzelnen Bebauungspläne.",
       "source": {
@@ -180,6 +189,24 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/stadtentwicklung/wirtschaft/arbeiten-in-wertheim"
+      }
+    },
+    {
+      "category": "Politik",
+      "title": "Schon viele grüne Haken konnten im Radverkehrskonzept gesetzt werden.Foto: Stadt WertheimMeldung vom10. Dezember 2026Radverkehrskonzept „hat ordentlich Strecke gemacht“Seit fünf Jahren arbeiten Gemeinderat und Stadtverwaltung daran, den Alltagsradverkehr in Wertheim Schritt für Schritt zu verbessern. Grundlage ist ein Radverkehrskonzept mit einem rund 70 Punkte umfassenden Maßnahmenkatalog. Über den aktuellen Stand der Umsetzung informierte Klimaschutzmanager Michel Dohne im Ausschuss für Bauwesen und Umwelt.",
+      "summary": "Seit fünf Jahren arbeiten Gemeinderat und Stadtverwaltung daran, den Alltagsradverkehr in Wertheim Schritt für Schritt zu verbessern. Grundlage ist ein Radverkehrskonzept mit einem rund 70 Punkte umfassenden Maßnahmenkatalog. Über den aktuellen Stand der Umsetzung informierte Klimaschutzmanager Mich",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/radverkehrskonzept-hat-ordentlich-strecke-gemacht"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Foto: Stadt WertheimMeldung vom10. Dezember 2026Erddeponie Nassig geschlossenDie Erddeponie Nassig ist ab Dienstag, 22. Dezember, für zwei Wochen geschlossen. Ab Dienstag, 5. Januar, hat die Erddeponie wieder zu den üblichen Zeiten geöffnet. Darauf weist die Stadtverwaltung hin.",
+      "summary": "Die Erddeponie Nassig ist ab Dienstag, 22. Dezember, für zwei Wochen geschlossen. Ab Dienstag, 5. Januar, hat die Erddeponie wieder zu den üblichen Zeiten geöffnet. Darauf weist die Stadtverwaltung hin.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/erddeponie-nassig-geschlossen"
       }
     },
     {
@@ -201,30 +228,12 @@
       }
     },
     {
-      "category": "Sonstiges",
-      "title": "Foto: Stadt WertheimMeldung vom07. Dezember 2026Mit dem Nachtwächter im Laternenschein zur BurgAlle Jahre wieder lädt das Burgrestaurant Wertheim zu einem stimmungsvollen, vorweihnachtlichen Abend auf die Burg ein. Am Donnerstag, 10. Dezember, beginnt um 18.30 Uhr an der Stiftskirche ein gemeinsamer Laternen-Spaziergang hinauf zur Burg.",
-      "summary": "Alle Jahre wieder lädt das Burgrestaurant Wertheim zu einem stimmungsvollen, vorweihnachtlichen Abend auf die Burg ein. Am Donnerstag, 10. Dezember, beginnt um 18.30 Uhr an der Stiftskirche ein gemeinsamer Laternen-Spaziergang hinauf zur Burg.",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/mit-dem-nachtwaechter-im-laternenschein-zur-burg"
-      }
-    },
-    {
       "category": "Wirtschaft",
       "title": "Foto: Stadt WertheimMeldung vom07. Dezember 2026Abfuhr gelbe Tonne und Altpapier im DezemberDer Abfallwirtschaftsbetrieb Main-Tauber-Kreis informiert über die Abholtermine für die gelbe Tonne und das Altpapier in Wertheim. Im Dezember wird an folgenden Terminen eingesammelt:",
       "summary": "Der Abfallwirtschaftsbetrieb Main-Tauber-Kreis informiert über die Abholtermine für die gelbe Tonne und das Altpapier in Wertheim. Im Dezember wird an folgenden Terminen eingesammelt:",
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/abfuhr-gelbe-tonne-und-altpapier-im-dezember"
-      }
-    },
-    {
-      "category": "Sport",
-      "title": "Foto: Stadt Wertheim / ShutterstockMeldung vom07. Dezember 2026Spieletreff für alle GenerationenDer nächste Spielenachmittag findet am Donnerstag, 10. Dezember, um 14.30 Uhr im Bürger- und Vereinstreff in Bestenheid statt. Hier treffen sich auf Initiative des Seniorenbeirats in 14-tägigem Turnus Menschen jeden Alters in zwangloser Atmosphäre.",
-      "summary": "Der nächste Spielenachmittag findet am Donnerstag, 10. Dezember, um 14.30 Uhr im Bürger- und Vereinstreff in Bestenheid statt. Hier treffen sich auf Initiative des Seniorenbeirats in 14-tägigem Turnus Menschen jeden Alters in zwangloser Atmosphäre.",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/spieletreff-fuer-alle-generationen"
       }
     },
     {
@@ -282,12 +291,12 @@
       }
     },
     {
-      "category": "Sonstiges",
-      "title": "Die traditionelle Weihnachtsausstellung im Glasmuseum ist vom 28. November bis 10. Januar zu sehen. Foto: GlasmuseumMeldung vom24. November 2026Gläserner Baumschmuck im Wandel der JahrhunderteBald glitzert und funkelt es wieder im Wertheimer Glasmuseum: Die traditionelle Weihnachtsausstellung „Christbaumschmuck aus Glas“ öffnet am Samstag, 28. November, um 16 Uhr. Bis zum 10. Januar 2027 können Besucherinnen und Besucher eine faszinierende Welt aus gläsernen Früchten, kleinen Tieren, zarten Figuren und schimmernden Kugeln entdecken.",
-      "summary": "Bald glitzert und funkelt es wieder im Wertheimer Glasmuseum: Die traditionelle Weihnachtsausstellung „Christbaumschmuck aus Glas“ öffnet am Samstag, 28. November, um 16 Uhr. Bis zum 10. Januar 2027 können Besucherinnen und Besucher eine faszinierende Welt aus gläsernen Früchten, kleinen Tieren, zar",
+      "category": "Verein",
+      "title": "Landrat Christoph Schauder, Sozialdezernentin Elisabeth Krug und Nicole Schwarz freuen sich über die neue Ehrenamtsliste. Foto: Landratsamt Main-Tauber-KreisMeldung vom18. November 2026Ehrenamtsliste gibt Überblick über Angebote im KreisBesuchsdienste, Fahrservices, Bewegungsangebote oder Hospizbegleitung: Eine kreisweite Ehrenamtsliste gibt einen Überblick über ehrenamtlich getragene Unterstützungsangebote für Seniorinnen und Senioren sowie Menschen mit Behinderungen. Die Übersicht mit ergänzender Kartendarstellung ist auf der Internetseite des Landratsamts Main-Tauber-Kreis abrufbar. Darüber informiert das Landratsamt in einer Pressemitteilung.",
+      "summary": "Besuchsdienste, Fahrservices, Bewegungsangebote oder Hospizbegleitung: Eine kreisweite Ehrenamtsliste gibt einen Überblick über ehrenamtlich getragene Unterstützungsangebote für Seniorinnen und Senioren sowie Menschen mit Behinderungen. Die Übersicht mit ergänzender Kartendarstellung ist auf der Int",
       "source": {
         "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/glaeserner-baumschmuck-im-wandel-der-jahrhunderte"
+        "url": "https://www.wertheim.de/ehrenamtsliste-gibt-ueberblick-ueber-angebote-im-kreis"
       }
     },
     {
