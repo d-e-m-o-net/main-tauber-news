@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "region": "Main-Tauber-Kreis",
   "items": [
     {
@@ -138,15 +138,6 @@
       }
     },
     {
-      "category": "Kriminalität",
-      "title": "Archivverbund Main-Tauber",
-      "summary": "Das Staatsarchiv Wertheim wurde 1978 eingerichtet, um die vom Land Baden-Württemberg zuvor erworbenen Archive der Fürsten von Löwenstein-Wertheim aufzunehmen. Seit 1988 trägt es den Archivverbund Main-Tauber, in dem sich das Land Baden-Württemberg, die Stadt Wertheim und der Main-Tauber-Kreis für ei",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/leben-in-wertheim/kultur-und-freizeit/kultur/archivverbund+main-tauber"
-      }
-    },
-    {
       "category": "Sonstiges",
       "title": "Wertheim-Card",
       "summary": "Die digitale Wertheim-Card ist ein elektronischer Geschenkgutschein, der derzeit bei über 50 verschiedenen Akzeptanzstellen in Wertheim eingelöst werden kann.",
@@ -189,6 +180,15 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/stadtentwicklung/wirtschaft/arbeiten-in-wertheim"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Die Schaffung von Wohnraum wie hier am Knackenberg ist einer der Schwerpunkte von Steg und Wohnbau. Foto: Stadt WertheimMeldung vom12. Dezember 2026Steg und Wohnbau weiter auf stabilem KursDie weitere Entwicklung des Krankenhauses, die Schaffung bezahlbaren Wohnraums sowie die aktuelle Lage im Bauträger- und Mietwohnungsbau standen im Mittelpunkt der Jahresschlusssitzung des Aufsichtsrats von Stadtentwicklungsgesellschaft (Steg) und Wohnbau. Geschäftsführer Thomas Müller berichtete über die wichtigsten Projekte und Herausforderungen der beiden Gesellschaften.",
+      "summary": "Die weitere Entwicklung des Krankenhauses, die Schaffung bezahlbaren Wohnraums sowie die aktuelle Lage im Bauträger- und Mietwohnungsbau standen im Mittelpunkt der Jahresschlusssitzung des Aufsichtsrats von Stadtentwicklungsgesellschaft (Steg) und Wohnbau. Geschäftsführer Thomas Müller berichtete üb",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/steg-und-wohnbau-weiter-auf-stabilem-kurs"
       }
     },
     {
