@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "region": "Main-Tauber-Kreis",
   "items": [
     {
@@ -138,6 +138,15 @@
       }
     },
     {
+      "category": "Kriminalität",
+      "title": "Archivverbund Main-Tauber",
+      "summary": "Das Staatsarchiv Wertheim wurde 1978 eingerichtet, um die vom Land Baden-Württemberg zuvor erworbenen Archive der Fürsten von Löwenstein-Wertheim aufzunehmen. Seit 1988 trägt es den Archivverbund Main-Tauber, in dem sich das Land Baden-Württemberg, die Stadt Wertheim und der Main-Tauber-Kreis für ei",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/leben-in-wertheim/kultur-und-freizeit/kultur/archivverbund+main-tauber"
+      }
+    },
+    {
       "category": "Sonstiges",
       "title": "Wertheim-Card",
       "summary": "Die digitale Wertheim-Card ist ein elektronischer Geschenkgutschein, der derzeit bei über 50 verschiedenen Akzeptanzstellen in Wertheim eingelöst werden kann.",
@@ -180,6 +189,15 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/stadtentwicklung/wirtschaft/arbeiten-in-wertheim"
+      }
+    },
+    {
+      "category": "Sonstiges",
+      "title": "Foto: Stadt WertheimMeldung vom14. Dezember 2026Erddeponie Nassig weiterhin geschlossenDie Erddeponie Nassig bleibt vorerst geschlossen. Durch den starken Regen der vergangenen Tage ist die Zufahrt zur Erddeponie weiterhin nicht möglich. Sie öffnet voraussichtlich wieder nach der Winterschließzeit am Dienstag, 5. Januar 2027. Darauf weist die Stadtverwaltung hin.",
+      "summary": "Die Erddeponie Nassig bleibt vorerst geschlossen. Durch den starken Regen der vergangenen Tage ist die Zufahrt zur Erddeponie weiterhin nicht möglich. Sie öffnet voraussichtlich wieder nach der Winterschließzeit am Dienstag, 5. Januar 2027. Darauf weist die Stadtverwaltung hin.",
+      "source": {
+        "name": "Stadt Wertheim",
+        "url": "https://www.wertheim.de/erddeponie-nassig-weiterhin-geschlossen"
       }
     },
     {
@@ -243,15 +261,6 @@
       "source": {
         "name": "Stadt Wertheim",
         "url": "https://www.wertheim.de/abfuhr-gelbe-tonne-und-altpapier-im-dezember"
-      }
-    },
-    {
-      "category": "Politik",
-      "title": "Foto: Stadt WertheimMeldung vom05. Dezember 2026Gemeinderat verabschiedet Haushalt 2027Der Wertheimer Gemeinderat kommt am Montag, 14. Dezember, zur letzten Sitzung in diesem Jahr zusammen. Beginn ist um 17 Uhr im Sitzungssaal des Rathauses. Auf der Tagesordnung stehen zunächst die Bürgerfragestunde und die Bekanntgabe nicht öffentlich gefasster Beschlüsse. Dann geht es mit diesen Themen weiter:",
-      "summary": "Der Wertheimer Gemeinderat kommt am Montag, 14. Dezember, zur letzten Sitzung in diesem Jahr zusammen. Beginn ist um 17 Uhr im Sitzungssaal des Rathauses. Auf der Tagesordnung stehen zunächst die Bürgerfragestunde und die Bekanntgabe nicht öffentlich gefasster Beschlüsse. Dann geht es mit diesen The",
-      "source": {
-        "name": "Stadt Wertheim",
-        "url": "https://www.wertheim.de/gemeinderat-verabschiedet-haushalt-2027"
       }
     },
     {
